@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A75AEF36-0578-4DE3-8D0F-624DB7BE4194}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2025", "2025", "{D7B03205-C894-4864-A265-185E4AFC836A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01", "01", "{2656CD76-28F1-46F2-872D-09230D94A62F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecretEntrance", "src\2025\01\SecretEntrance\SecretEntrance.csproj", "{CBB02554-DB9E-4471-93D6-53310595748B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D7B03205-C894-4864-A265-185E4AFC836A} = {A75AEF36-0578-4DE3-8D0F-624DB7BE4194}
+		{2656CD76-28F1-46F2-872D-09230D94A62F} = {D7B03205-C894-4864-A265-185E4AFC836A}
+		{CBB02554-DB9E-4471-93D6-53310595748B} = {2656CD76-28F1-46F2-872D-09230D94A62F}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBB02554-DB9E-4471-93D6-53310595748B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBB02554-DB9E-4471-93D6-53310595748B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBB02554-DB9E-4471-93D6-53310595748B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBB02554-DB9E-4471-93D6-53310595748B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
